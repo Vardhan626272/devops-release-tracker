@@ -11,7 +11,7 @@ function App() {
 
   const fetchReleases = async () => {
     try {
-      const response = await fetch('https://opulent-guide-7q66x6p9gwwhx6qj-8080.app.github.dev/api/releases')
+      const response = await fetch('https://devops-release-tracker.onrender.com/api/releases')
       const data = await response.json()
       setReleases(data)
     } catch (error) {
@@ -23,7 +23,7 @@ function App() {
   const handleSubmit = async (e) => {
     e.preventDefault()
     try {
-      const response = await fetch('https://opulent-guide-7q66x6p9gwwhx6qj-8080.app.github.dev/api/releases', {
+      const response = await fetch('https://devops-release-tracker.onrender.com/api/releases', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData)
