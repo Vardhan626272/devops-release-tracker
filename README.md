@@ -1,33 +1,29 @@
-# DevOps Release Management Tracker
+# DevOps Release Management Tracker 🚀
 
-A full-stack release dashboard designed to track software versioning and streamline release management workflows. This application provides a centralized interface for monitoring deployment statuses across different environments.
+A full-stack web application designed to track software versioning and manage DevSecOps release cycles. This project was built to demonstrate core Software Engineering principles, including Object-Oriented Programming (OOP), RESTful API design, and client-server architecture.
 
-## 🚀 Tech Stack
+## 💻 Tech Stack
+* **Frontend:** React.js, Vite, HTML5/CSS3
+* **Backend:** Java, Spring Boot, Spring Data JPA
+* **Database:** H2 Database (In-Memory)
+* **Tools:** Git, GitHub Codespaces, Maven, npm
 
-*   **Frontend:** React.js
-*   **Backend:** Java / Spring Boot (REST API)
-*   **Database:** H2 In-Memory Database
-*   **Deployment:** Cloud Platforms (Frontend & Backend routed to public cloud endpoints)
+## ⚙️ Features
+* **RESTful API:** Robust Java Spring Boot backend handling GET and POST requests.
+* **State Management:** React frontend utilizing `useState` and `useEffect` hooks for seamless data rendering.
+* **CORS Integration:** Secure cross-origin resource sharing configured to connect the client and server.
+* **Responsive UI:** Clean, modern dashboard for logging and viewing software releases in real-time.
 
-## ✨ Features
+## 🧠 Challenges & Solutions
+* **Challenge:** Managing Cross-Origin Resource Sharing (CORS) when connecting the React development server to the Spring Boot backend in a cloud environment.
+* **Solution:** Implemented the `@CrossOrigin` annotation on the Spring Boot REST Controller to explicitly allow HTTP traffic from the frontend origin, ensuring secure and successful data fetching.
+* **Challenge:** Transitioning from local development to a public cloud workspace (GitHub Codespaces) caused network blocking on internal ports.
+* **Solution:** Reconfigured VS Code port visibility to "Public" and dynamically updated the React `fetch` API URLs to route to the newly exposed cloud endpoints rather than standard `localhost`.
 
-*   **Version Tracking:** Monitor software versions and release lifecycles.
-*   **RESTful Architecture:** Asynchronous data fetching and cross-origin request handling.
-*   **Robust State Management:** Clean client-side rendering with React.
-*   **Feature-Branching Workflow:** Developed using clean Git collaboration practices.
+## 🚀 How to Run Locally
 
-## 📂 Project Structure
-
-*   `/frontend` - Contains the React.js client application.
-*   `/backend` - Contains the Spring Boot server and API logic.
-
-## 🛠️ Local Setup Instructions
-
-To run this project locally, you will need to start both the backend server and the frontend development server.
-
-### 1. Backend Setup
-Navigate to the backend directory and start the Spring Boot application:
+### 1. Start the Java Backend
+Navigate to the backend directory and run the Spring Boot server:
 ```bash
 cd backend
-# Run the Spring Boot wrapper (adjust if using Maven vs Gradle)
 ./mvnw spring-boot:run
